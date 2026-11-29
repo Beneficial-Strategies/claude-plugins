@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Beneficial-Strategies/iso20022-mcp",
   "title": "ISO 20022 MCP",
-  "description": "Query the complete ISO 20022 financial messaging specification — 2,600+ message definitions, 12,000+ components, code sets, and migration paths.",
+  "description": "ISO 20022 messages, components, code sets and version changes, queried live from the specification.",
   "version": "1.0.0",
   "websiteUrl": "https://iso20022-mcp.beneficialstrategies.com/connect",
   "repository": {
