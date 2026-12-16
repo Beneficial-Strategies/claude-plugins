@@ -45,7 +45,7 @@ For how the specification is organized (business layer and message layer, identi
 - **Cite identifiers and versions.** Say `pain.001.001.12`, not "the credit transfer message", and give the ISO ID of anything a follow-up read will need. Names are not unique; ISO IDs are.
 - **Never guess a field.** If a read does not show it, say it was not found and search again. A field, a code or a multiplicity comes from the server, not from memory.
 - **Say how current it is.** The server serves one ISO snapshot at a time; `iso20022://snapshots` gives its date.
-- **ISO's text is ISO's.** The definitions the server returns are ISO's, provided as is; the only authoritative source is <https://www.iso20022.org/>.
+- **ISO's text is ISO's.** The definitions the server returns are ISO's, provided as is; the only authoritative source is [iso20022.org](https://www.iso20022.org/).
 
 ## When something fails
 
