@@ -23,7 +23,7 @@ Be honest about it. A plan limits how much a read returns, not whether it works:
 
 - A capped answer says so: `page.capped` is true and `meta.notice` (and `meta.notices`) explain, with the real size where it is known. Pass that on instead of presenting the capped list as complete.
 - Some resources are only for paid plans and are not listed for the others. If something the user needs is missing, check the index at `iso20022-mcp://`, which lists exactly what they may read, and tell them what upgrading would add by reading `iso20022-mcp://account/subscription`.
-- Subscribing, managing billing and organizations are tools (`subscribe`, `manage_billing`, `create_organization`, and so on). Use them only when the user asks, and describe what they do first.
+- Subscribing, managing billing and organizations are tools (`subscribe`, `subscribe_organization`, `manage_billing`, and so on). Use them only when the user asks, and describe what they do first.
 
 ## What to ask first
 
